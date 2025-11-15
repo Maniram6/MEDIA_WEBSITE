@@ -1,0 +1,28 @@
+Level0 Page :::
+
+Contains Below =>
+
+Logo
+Short description of website
+Login/Password inputs {Submit button}
+create new user option
+
+
+Creating User ::: {When clicked on Create User}
+
+First Name
+Last Name
+profile pic
+Email
+PhoneNo
+Username
+{submit button}
+
+Re-direct to Level0 Page.
+
+Home Page ::: {Open after successful login} - Encrypt the password, use session-cookie and 
+
+{ my posts , friends, friend request, approval, friend posts, send friend request, likes}
+ 
+
+

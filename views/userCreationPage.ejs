@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MRM Social Media</title>
+    <link rel="stylesheet" href="stylesheets/userCreationPage.css">
+</head>
+<body>
+    <div id="mainBackgroundDiv">
+        <h1 class="Heading">Welcome Darlings! to Account Creation Page</h1>
+        <h3 class="Breif">Please fill below information and click "Sign Up"</h3>
+        <a href="/" class="backToHome">Back to Login Page</a>
+        <div id="formDiv">
+            <form method="POST" action="/userCreation" id="createUserForm" onkeydown="return event.key != 'Enter';">
+
+                <input type="text" name="firstname" class="createFirstname" placeholder="Enter First Name">
+                <input type="text" name="lastName" class="createLastname" placeholder="Enter Last Name">
+                <input type="password" name="Password" class="createPassword" placeholder="Enter Password">
+                <input type="password" name="confirmPassword" class="confirmPassword" placeholder="Confirm Password">
+                <input type="text" name="imageUrl" class="createImageurl" placeholder="Provide profile image url (optional)">
+                <input type="email" name="email" class="createEmail" placeholder="Enter your email">
+                <input type="number" name="mobileNo" class="createPhoneno" placeholder="Enter mobile no">
+                <input type="text" name="username" class="createUsername" placeholder="Enter Username">
+                <input type="submit" class="createSubmit" value="Sign Up">
+        
+                
+            </form>
+        </div>
+
+
+        <div class="popup">
+            <img src="../public/images/pop_up_tick.jpeg" alt="">
+            <h2>Thank You!</h2>
+            <p >Your Account is successfully created</p>
+            <button></button>
+        </div>
+    </div>
+    
+</body>
+</html>

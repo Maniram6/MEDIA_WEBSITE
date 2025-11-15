@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MRM Social Media</title>
+    <link rel="stylesheet" href="stylesheets/homePage.css">
+</head>
+<body>
+    <div class="HeaderDiv">
+        <div class="leftHeader">
+
+        </div>
+        <form action="/" method="get" class="rightHeader">
+            <input type="submit" class="homePagerighHeaderLogout" value="Log out">
+        </form>
+    </div>
+
+    <div class="mainBodyDiv">
+        <div class="postBodyDiv">
+            <h2 class="homePageGreetUser"> Welcome <span><%= name %></span>,</h2>
+            <p class="homePageRandomMotivationText"> Keep enjoying life every second</p>
+
+            <form method="POST" action="/Home/userPostCreation" class="createPostForm">
+                <input type="text" class="newPostTitle" name="newPostTitle" placeholder="Title goes here" onkeydown="return event.key != 'Enter';">
+                <textarea class="newPostBrief" name="newPostBrief" name="newPostBrief" placeholder="Write what's on your mind..."></textarea>
+                <input type="submit" class="newPostSubmit" name="newPostSubmit" value="POST" onkeydown="return event.key != 'Enter';">
+            </form>
+
+            <!-- <div class="singlePostDiv">
+                <h3>Daily Update!</h3>
+                <p>Today, I feeling crazy to distribute one crore rupees to everyone who greed me with  "Hello".
+                    But my bank reminded me "Your account Balance is Rs-/169. 😁"
+                </p>
+            </div> -->
+
+            <% allUserPosts.reverse().forEach((n) => { %>
+
+                <div class="singlePostDiv">
+                    <h3><%= n.title %></h3>
+                    <p><%= n.brief %></p>
+                    <div class="singlePostDivFeature">
+                        <form action="" method="post">
+                            <input type="submit" value="Like">
+                            <input type="submit" value="Comments">
+                            <input type="submit" value="Delete Post">
+                        </form>
+                    </div>
+                </div>
+            <% }); %>
+
+        </div>
+    </div>
+</body>
+</html>
